@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome in Dtango</title>
+    <h1>Welcome to the text analyzer. Enter your text below.</h1>
+</head>
+<body>
+    
+    <form action="/removepunc" method="get">
+        <textarea name="text" style="height: 159px; width: 1323px;"></textarea>
+        <input type="checkbox" name="removepunc"> Remove Panctuations <br>
+        <input type="checkbox" name="capitalize"> Capitalize Text <br>
+        <input type="checkbox" name="newlineremove"> New Line Remover <br>
+        <input type="checkbox" name="extraspaceremove"> Extra Space Remover <br>
+        <input type="checkbox" name="charcount"> Count Character <br>
+        <button type="submit">Analyze Text</button>
+    </form>
+</body>
+</html>
